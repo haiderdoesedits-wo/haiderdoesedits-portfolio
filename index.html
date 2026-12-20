@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Haider Abbas (haiderdoesedits) — Video Editor & Motion Designer</title>
+  <meta name="description" content="Portfolio of Haider Abbas (haiderdoesedits) — Level 2 Fiverr Seller, 100+ clients, 200+ viral reels for @qasimasadsalam. 3D anime edits, IRL reels, podcasts, GMVs, and custom sound design.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%23E81922'/><text x='50' y='69' font-size='56' font-family='sans-serif' font-weight='bold' fill='white' text-anchor='middle'>H</text></svg>">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- 3D Depth Particle Canvas -->
+  <canvas id="bg3dCanvas" class="bg-3d-canvas" aria-hidden="true"></canvas>
+
+  <!-- Custom Magnetic Play Cursor (Desktop) -->
+  <div class="play-cursor-lens" id="playCursorLens" aria-hidden="true">
+    <span>WATCH ▶</span>
+  </div>
+
+  <!-- =========================================================
+       HEADER + STICKY LIVE NLE TIMELINE PLAYHEAD SCRUBBER
+       ========================================================= -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#hero" class="brand-logo" aria-label="haiderdoesedits Home">
+        <div class="brand-mark">H</div>
+        <div>
+          <div class="brand-title">HAIDER ABBAS</div>
+          <div class="brand-sub">haiderdoesedits // 編集者</div>
+        </div>
+      </a>
+
+      <ul class="nav-menu">
+        <li><a href="#reviews" class="nav-link" data-section="reviews">Reviews</a></li>
+        <li><a href="#qasim-showcase" class="nav-link" data-section="qasim-showcase">Qasim Reels</a></li>
+        <li><a href="#works" class="nav-link" data-section="works">Edit Vault</a></li>
+        <li><a href="#scrapbook" class="nav-link" data-section="scrapbook">Editor's Desk</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Book a Cut</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="audio-toggle-btn" id="audioToggleBtn" title="Enable UI Sound FX">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+          </svg>
+          <span id="audioBtnLabel">SFX OFF</span>
+        </button>
+
+        <a href="https://www.fiverr.com/haiderdoesedits?public_mode=true" target="_blank" rel="noopener noreferrer" class="hire-btn">
+          <span>Hire on Fiverr</span>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <line x1="7" y1="17" x2="17" y2="7"></line>
+            <polyline points="7 7 17 7 17 17"></polyline>
+          </svg>
+        </a>
+
+        <button class="mobile-menu-btn" aria-label="Menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Live Scroll-Synced Timeline Ruler -->
+    <div class="nle-timeline-bar" aria-label="Interactive Timeline Navigation">
+      <div class="container nle-timeline-inner">
+        <div class="nle-timecode" id="nleTimecode">00:00:00:00</div>
+        <div class="nle-ruler-track" id="nleRulerTrack" title="Click anywhere on the timeline to scrub">
+          <div class="nle-progress-fill" id="nleProgressFill"></div>
+          <div class="nle-playhead" id="nlePlayhead"></div>
+          <button type="button" class="nle-marker active" data-jump="#hero">01 INTRO</button>
+          <button type="button" class="nle-marker" data-jump="#reviews">02 REVIEWS</button>
+          <button type="button" class="nle-marker" data-jump="#qasim-showcase">03 QASIM</button>
+          <button type="button" class="nle-marker" data-jump="#works">04 VAULT</button>
+          <button type="button" class="nle-marker" data-jump="#scrapbook">05 DESK</button>
+          <button type="button" class="nle-marker" data-jump="#contact">06 BOOK</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HERO: EDITORIAL MANGA POSTER (Clean Custom Ink Vector + Draggable Stickers)
+         ========================================================= -->
+    <section class="hero-section paper-grid" id="hero">
+      <div class="container">
+
+        <div class="hero-top-meta">
+          <div class="hero-name-row">
+            <span data-editable="true" data-key="hero_name">HAIDER ABBAS</span>
+            <span class="badge-fiverr" data-editable="true" data-key="hero_fiverr">LEVEL 2 FIVERR SELLER</span>
+            <span style="font-size:0.8rem; color:#4B4E58;" data-editable="true" data-key="hero_clients">// 100+ CLIENTS WORLDWIDE</span>
+          </div>
+          <div class="hero-year-stamp" data-editable="true" data-key="hero_year">2026</div>
+        </div>
+
+        <div class="hero-poster-stage">
+          <!-- Giant Split Red Typography -->
+          <div class="hero-giant-type" aria-hidden="true">
+            <div class="hero-giant-col">
+              <span>PO</span>
+              <span>F</span>
+            </div>
+            <div class="hero-giant-col">
+              <span>RT</span>
+              <span>LIO</span>
+            </div>
+          </div>
+
+          <!-- Centerpiece Avatar Character (Kuroo Pose Switcher + Funny Quips) -->
+          <div class="hero-centerpiece image-customizable-container" data-image-key="hero_character">
+            <div class="hero-avatar-bubble" id="heroAvatarBubble">Ready to cut? Click me ✦</div>
+            <img
+              src="assets/images/avatars/uniform-4.png"
+              alt="Haider Abbas Anime Avatar"
+              class="hero-avatar-img"
+              id="heroCharacterImg"
+            >
+            <div class="hero-pose-switcher" aria-label="Switch hero avatar outfit">
+              <button type="button" class="pose-btn active" data-pose="assets/images/avatars/uniform-4.png">👔 Uniform</button>
+              <button type="button" class="pose-btn" data-pose="assets/images/avatars/jersey-4.png">🏐 Jersey #1</button>
+              <button type="button" class="pose-btn" data-pose="assets/images/avatars/chibi-4.png">✨ Chibi</button>
+            </div>
+
+            <button type="button" class="btn-change-site-img" onclick="triggerSiteImageChange('hero_character', event)">
+              📷 Swap Artwork
+            </button>
+            <div class="site-img-drop-overlay">⬇ DROP ARTWORK HERE</div>
+          </div>
+
+          <!-- Draggable Interactive Stickers -->
+          <div class="hero-sticker sticker-tl" data-editable="true" data-key="sticker_1" title="Drag me around!">
+            <span>⚡ 200+ REELS • MILLIONS OF VIEWS</span>
+          </div>
+          <div class="hero-sticker sticker-tr" data-editable="true" data-key="sticker_2" title="Drag me around!">
+            <span>★ LEVEL 2 SELLER • 5.0 RATING</span>
+          </div>
+          <div class="hero-sticker sticker-bl" data-editable="true" data-key="sticker_3" title="Drag me around!">
+            <span>EST. 2019 • ANIME & COMMERCIAL</span>
+          </div>
+          <div class="hero-sticker sticker-br" data-editable="true" data-key="sticker_4" title="Drag me around!">
+            <span>🎬 3D AMV • PODCAST • GMV • SFX</span>
+          </div>
+        </div>
+
+        <div class="hero-bottom-actions">
+          <div class="pixel-moniker">
+            <span data-editable="true" data-key="pixel_brand">haiderdoesedits</span>
+            <span class="jp">映像の魔術師</span>
+          </div>
+
+          <div class="hero-cta-group">
+            <button type="button" class="btn-hero-play" onclick="openVideoModal('miles-morales')">
+              <span>▶ Miles Morales Cut</span>
+            </button>
+            <button type="button" class="btn-hero-outline" onclick="openVideoModal('kanao-3d')">
+              <span>▶ Kanao 3D AMV</span>
+            </button>
+            <a href="#qasim-showcase" class="btn-hero-outline">
+              <span>Qasim Reels ↓</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Torn Crimson Marquee Divider -->
+    <svg class="torn-top-edge" viewBox="0 0 1200 36" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,36 L0,18 Q40,32 90,14 Q140,2 190,22 Q240,35 300,12 Q360,2 420,24 Q480,34 540,14 Q600,4 660,22 Q720,36 780,15 Q840,0 900,20 Q960,34 1020,12 Q1080,4 1140,24 L1200,14 L1200,36 Z" fill="#E81922"></path>
+    </svg>
+    <div class="torn-crimson-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item">3D ANIME EDITS <span class="marquee-sep">✦</span></span>
+        <span class="marquee-item">200+ VIRAL REELS FOR @QASIMASADSALAM <span class="marquee-sep">✦</span></span>
+        <span class="marquee-item">HIGH-RETENTION PODCASTS <span class="marquee-sep">✦</span></span>
+        <span class="marquee-item">GOD OF WAR GMV <span class="marquee-sep">✦</span></span>
+        <span class="marquee-item">CUSTOM FOLEY & SOUND DESIGN <span class="marquee-sep">✦</span></span>
+        <span class="marquee-item">100+ GLOBAL CLIENTS <span class="marquee-sep">✦</span></span>
+        <span class="marquee-item">3D ANIME EDITS <span class="marquee-sep">✦</span></span>
+        <span class="marquee-item">200+ VIRAL REELS FOR @QASIMASADSALAM <span class="marquee-sep">✦</span></span>
+        <span class="marquee-item">HIGH-RETENTION PODCASTS <span class="marquee-sep">✦</span></span>
+        <span class="marquee-item">GOD OF WAR GMV <span class="marquee-sep">✦</span></span>
+        <span class="marquee-item">CUSTOM FOLEY & SOUND DESIGN <span class="marquee-sep">✦</span></span>
+        <span class="marquee-item">100+ GLOBAL CLIENTS <span class="marquee-sep">✦</span></span>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         01. INTERACTIVE CLIENT REVIEWS DECK (Stacked 3D Flip Deck + Avatar Host)
+         ========================================================= -->
+    <section class="ed-section ed-section-reviews" id="reviews">
+      <div class="reviews-bg-glow" aria-hidden="true"></div>
+      <div class="container" style="position:relative; z-index:2;">
+
+        <div class="ed-heading-row">
+          <div>
+            <div class="ed-kicker">01 / 100+ CLIENTS • LEVEL 2 FIVERR RECEIPTS</div>
+            <h2 class="ed-title">CLIENT <span>REVIEWS</span></h2>
+          </div>
+          <p class="ed-lead">Click or fling the top review card to toss it aside and reveal the next one underneath — real feedback from creators worldwide.</p>
+        </div>
+
+        <div class="reviews-playground">
+          <!-- Left / Main: 3D Stacked Review Cards + Controls -->
+          <div class="reviews-deck-column">
+            <div class="reviews-stack-hint">
+              <span>👆 CLICK OR DRAG TOP REVIEW TO FLIP</span>
+              <span class="reviews-counter-pill" id="reviewsCounterPill">1 / 13</span>
+            </div>
+
+            <div class="reviews-stage-wrap">
+              <!-- Tossed / Reviewed mini pile indicator on the side -->
+              <div class="reviews-discard-pile" id="reviewsDiscardPile" aria-hidden="true">
+                <span>REVIEWED</span>
+                <strong id="reviewsDiscardCount">0</strong>
+              </div>
+
+              <!-- Stacked 3D Deck -->
+              <div class="reviews-deck-stage" id="reviewsDeckStage"></div>
+
+              <!-- Sparkle burst container -->
+              <div class="reviews-sparkles-layer" id="reviewsSparklesLayer" aria-hidden="true"></div>
+            </div>
+
+            <div class="reviews-controls-row">
+              <button type="button" class="rev-ctrl-btn" id="revPrevBtn" title="Bring back previous review">← Bring Back</button>
+              <button type="button" class="rev-ctrl-btn rev-ctrl-primary" id="revNextBtn" title="Flip to next review">Next Review →</button>
+              <button type="button" class="rev-ctrl-btn" id="revShuffleBtn" title="Shuffle deck">🔀 Shuffle</button>
+              <button type="button" class="rev-ctrl-btn" id="revAutoBtn" title="Auto-flip reviews">▶ Auto</button>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Kuroo Avatar Host -->
+          <div class="reviews-host-column reveal-on-scroll">
+            <div class="reviews-host-card">
+              <div class="reviews-host-badge">★ 5.0 FIVERR LEVEL 2</div>
+              <div class="reviews-avatar-bubble" id="reviewsAvatarBubble">
+                Click a review to flip through the receipts!
+              </div>
+              <div class="reviews-host-avatar-wrap" id="reviewsAvatarHost" title="Click me to shuffle!">
+                <img src="assets/images/avatars/uniform-2.png" alt="Haider Avatar Hosting Reviews" class="reviews-host-avatar" id="reviewsHostAvatarImg">
+              </div>
+              <div class="reviews-host-footer">
+                <div>
+                  <strong>100+ Orders Completed</strong>
+                  <span>Worldwide Anime, GMV & Reels Clients</span>
+                </div>
+                <a href="https://www.fiverr.com/haiderdoesedits?public_mode=true" target="_blank" rel="noopener noreferrer" class="btn-reviews-fiverr">
+                  Verify on Fiverr ↗
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         02. QASIM ASAD SALAM DEDICATED CLIENT SHOWCASE
+         ========================================================= -->
+    <section class="ed-section" id="qasim-showcase">
+      <div class="container">
+
+        <div class="ed-heading-row">
+          <div>
+            <div class="ed-kicker">02 / CLIENT SPOTLIGHT & VIRAL GROWTH</div>
+            <h2 class="ed-title">QASIM ASAD <span>SALAM</span></h2>
+          </div>
+          <p class="ed-lead">Official lead video editor behind 200+ high-retention reels — engineered with punchy 3-second hooks, kinetic captions, and rhythmic sound design.</p>
+        </div>
+
+        <!-- Creator Profile Card with Qasim's Photo -->
+        <div class="qasim-profile-card">
+          <div class="qasim-avatar-wrap image-customizable-container" data-image-key="qasim_portrait">
+            <img
+              src="assets/images/qasim-asad-salam.jpg"
+              alt="Qasim Asad Salam"
+              class="qasim-avatar-img"
+              id="qasimPortraitImg"
+            >
+            <div class="qasim-ig-ring" title="Instagram Creator">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </div>
+            <button type="button" class="btn-change-site-img" style="bottom:-6px; right:-10px;" onclick="triggerSiteImageChange('qasim_portrait', event)">
+              📷 Photo
+            </button>
+            <div class="site-img-drop-overlay" style="border-radius:50%; font-size:0.9rem;">⬇ DROP</div>
+          </div>
+
+          <div>
+            <div class="qasim-meta-badge">★ ONGOING RETAINER PARTNER</div>
+            <h3 class="qasim-name">Qasim Asad Salam</h3>
+            <div class="qasim-handle">@qasimasadsalam • Instagram Reels & Short-Form</div>
+            <p class="qasim-bio">
+              "Over 200+ reels edited and counting — generating millions and millions of organic views through tight pacing, custom finance/podcast visual callouts, and scroll-stopping hooks."
+            </p>
+          </div>
+
+          <div class="qasim-metrics-col">
+            <div class="qasim-stat-pills">
+              <div class="qasim-stat-box">
+                <strong>200+</strong>
+                <span>Reels Edited</span>
+              </div>
+              <div class="qasim-stat-box">
+                <strong>MILLIONS</strong>
+                <span>Organic Views</span>
+              </div>
+            </div>
+
+            <a href="https://www.instagram.com/qasimasadsalam/?hl=en" target="_blank" rel="noopener noreferrer" class="btn-qasim-ig">
+              <span>Visit @qasimasadsalam on Instagram ↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Under His Picture: Most Viewed Videos & Thumbnails with Views -->
+        <div class="qasim-reels-header">
+          <div style="display:flex; align-items:center; gap:16px; flex-wrap:wrap;">
+            <div class="avatar-companion avatar-qasim reveal-on-scroll" id="qasimAvatarBuddy" title="Click me!">
+              <img src="assets/images/avatars/chibi-2.png" alt="Chibi Avatar" class="avatar-cutout-img">
+              <div class="avatar-signboard" id="qasimAvatarSpeech">200+ Reels! Pick one ↓</div>
+            </div>
+            <div class="qasim-reels-heading">
+              <span>🔥 TOP & MOST VIEWED REELS EDITED FOR QASIM</span>
+            </div>
+          </div>
+          <div style="display:flex; gap:10px; align-items:center;">
+            <span style="font-family:var(--font-mono); font-size:0.74rem; color:var(--text-muted);">Click any thumbnail to watch • Edit Mode (Ctrl+E) to update views</span>
+            <button type="button" class="admin-btn admin-btn-accent" id="btnAddQasimReelInline" style="display:none;" onclick="openAddQasimModal()">
+              + Add Qasim Reel
+            </button>
+          </div>
+        </div>
+
+        <div class="qasim-reels-grid" id="qasimReelsGrid">
+          <!-- Rendered dynamically from PORTFOLIO_DATA.qasimReels -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         02. THE EDIT VAULT (Filters + Grid / Filmstrip Switcher)
+         ========================================================= -->
+    <section class="ed-section ed-section-alt" id="works">
+      <div class="container">
+
+        <div class="ed-heading-row">
+          <div>
+            <div class="ed-kicker">03 / FULL ARCHIVE & FEATURED CUTS</div>
+            <h2 class="ed-title">THE EDIT <span>VAULT</span></h2>
+          </div>
+          <p class="ed-lead">Switch categories or flip between Grid and Filmstrip Carousel to browse 3D anime edits, GMVs, podcast cuts, and sound design.</p>
+        </div>
+
+        <div class="vault-controls-bar" style="position:relative;">
+          <div class="filter-tabs-container" id="filterTabs"></div>
+
+          <div class="view-mode-controls">
+            <button type="button" class="view-toggle-btn active" id="viewGridBtn">⊞ Grid</button>
+            <button type="button" class="view-toggle-btn" id="viewCarouselBtn">◈ 3D Coverflow</button>
+            <div class="carousel-nav-group" id="carouselNavGroup">
+              <button type="button" class="carousel-arrow-btn" id="carouselPrevBtn" aria-label="Previous edit">←</button>
+              <button type="button" class="carousel-arrow-btn" id="carouselNextBtn" aria-label="Next edit">→</button>
+            </div>
+          </div>
+
+          <!-- Corner Sitter Chibi Avatar reacting to filter tabs -->
+          <div class="vault-avatar-sitter" id="vaultAvatarBuddy" title="Click me!">
+            <div class="avatar-tiny-bubble" id="vaultAvatarSpeech">3D & edits loaded.</div>
+            <img src="assets/images/avatars/chibi-4.png" alt="Sitting Avatar" class="avatar-cutout-img">
+          </div>
+        </div>
+
+        <div class="videos-masonry-grid" id="videosGrid"></div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         03. THE EDITOR'S DESK (Interactive Scrapbook Moodboard)
+         ========================================================= -->
+    <section class="ed-section" id="scrapbook">
+      <div class="container">
+
+        <div class="ed-heading-row">
+          <div>
+            <div class="ed-kicker">04 / CREDENTIALS & TOOLKIT</div>
+            <h2 class="ed-title">EDITOR'S <span>DESK</span></h2>
+          </div>
+          <p class="ed-lead">Click the smartwatch face to cycle screens, or tap any software tile on the SD card to see how I use it.</p>
+        </div>
+
+        <div class="scrapbook-desk-grid">
+          <div class="scrapbook-col">
+            <!-- Clickable Interactive Smartwatch -->
+            <div class="smartwatch-device" id="interactiveWatch" title="Click watch to switch screen">
+              <div class="smartwatch-dial"></div>
+              <div class="smartwatch-header">
+                <span class="smartwatch-title-tag" id="watchFaceLabel"> about me</span>
+                <span id="watchClock">12:15</span>
+                <span class="smartwatch-battery">100% ⚡</span>
+              </div>
+
+              <div class="smartwatch-body">
+                <div class="smartwatch-face active" data-face="0">
+                  <h4>Haider Abbas (haiderdoesedits)</h4>
+                  <p>Started in 2019 in the Instagram anime editing scene before scaling to 100+ Fiverr clients (Level 2 Seller) and 200+ viral reels for @qasimasadsalam.</p>
+                </div>
+                <div class="smartwatch-face" data-face="1">
+                  <h4>Live Career Numbers</h4>
+                  <p>• 100+ Global Clients (5.0 ★)<br>• 200+ Reels for @qasimasadsalam<br>• Millions of Organic Views<br>• 6+ Years Editing Mastery</p>
+                </div>
+                <div class="smartwatch-face" data-face="2">
+                  <h4>Booking Status: OPEN</h4>
+                  <p>Currently taking monthly reel retainers, 3D AMV commissions, and podcast post-production slots. 24–48h turnaround available.</p>
+                </div>
+              </div>
+
+              <div class="smartwatch-hint">
+                <span>TAP WATCH TO CYCLE</span>
+                <span id="watchFaceCounter">1 / 3</span>
+              </div>
+            </div>
+
+            <!-- Experience Receipt -->
+            <div class="receipt-paper">
+              <div class="tape-strip"></div>
+              <div class="receipt-header">
+                <h3>EXPERIENCE RECEIPT</h3>
+                <p>ORDER // HAIDER-2019-2026 • VERIFIED TRACK RECORD</p>
+              </div>
+              <div class="receipt-timeline-item">
+                <div>
+                  <div class="receipt-role">Anime & AMV Editor</div>
+                  <div class="receipt-sub">Instagram origins (@haiderdoesedits)</div>
+                </div>
+                <div class="receipt-date">2019 - 2020</div>
+              </div>
+              <div class="receipt-timeline-item">
+                <div>
+                  <div class="receipt-role">Fiverr Level 2 Seller</div>
+                  <div class="receipt-sub">100+ global clients • 5.0 ★ rating</div>
+                </div>
+                <div class="receipt-date">2020 - 2026</div>
+              </div>
+              <div class="receipt-timeline-item">
+                <div>
+                  <div class="receipt-role">Lead Editor @qasimasadsalam</div>
+                  <div class="receipt-sub">200+ reels crafted • Millions of views</div>
+                </div>
+                <div class="receipt-date">2023 - NOW</div>
+              </div>
+              <div class="receipt-timeline-item">
+                <div>
+                  <div class="receipt-role">3D Motion & Sound Designer</div>
+                  <div class="receipt-sub">Blender 3D camera projection & custom foley</div>
+                </div>
+                <div class="receipt-date">2022 - 2026</div>
+              </div>
+              <div class="receipt-footer-stamp">
+                <span class="stamp-verified">APPROVED & VERIFIED</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="scrapbook-col">
+            <!-- Popsicle Stick -->
+            <div class="popsicle-stick">
+              <div class="popsicle-title">CORE ABILITIES</div>
+              <div class="abilities-tag-cloud">
+                <span class="ability-pill">3D Camera Mapping</span>
+                <span class="ability-pill">Anime AMV / GMV</span>
+                <span class="ability-pill">Retention Pacing</span>
+                <span class="ability-pill">Speed Ramping</span>
+                <span class="ability-pill">Kinetic Captions</span>
+                <span class="ability-pill">Custom Foley & SFX</span>
+                <span class="ability-pill">Color Grading</span>
+                <span class="ability-pill">Multi-Cam Podcasts</span>
+              </div>
+            </div>
+
+            <!-- Interactive SD Card -->
+            <div class="sd-card-container">
+              <div class="sd-card-notch"></div>
+              <div class="sd-card-header">
+                <div>
+                  <div class="sd-label-text">SOFTWARE SKILLS</div>
+                  <div style="font-family:var(--font-mono); font-size:0.68rem; color:#fff;">CLICK A TILE TO INSPECT WORKFLOW</div>
+                </div>
+                <span style="font-family:var(--font-mono); font-size:0.7rem; color:var(--text-muted);">4K / 60FPS</span>
+              </div>
+
+              <div class="software-badges-grid" id="softwareTilesGrid">
+                <button type="button" class="software-app-tile selected" data-tool="After Effects: My primary engine for 3D camera projection, Twixtor velocity ramping, compositing, and manga VFX.">
+                  <div class="app-glyph" style="background:#00005B; color:#9999FF; border:2px solid #9999FF;">Ae</div>
+                  <div class="app-name">After Effects</div>
+                  <div class="app-level">Master</div>
+                </button>
+                <button type="button" class="software-app-tile" data-tool="Premiere Pro: Surgical narrative cutting, multi-cam podcast syncing, fast reel assembly, and final color finishing.">
+                  <div class="app-glyph" style="background:#300038; color:#EA77FF; border:2px solid #EA77FF;">Pr</div>
+                  <div class="app-name">Premiere Pro</div>
+                  <div class="app-level">Master</div>
+                </button>
+                <button type="button" class="software-app-tile" data-tool="Photoshop: Custom manga panel cutouts, high-CTR YouTube/Reel thumbnails, and layered 3D parallax textures.">
+                  <div class="app-glyph" style="background:#001E36; color:#31A8FF; border:2px solid #31A8FF;">Ps</div>
+                  <div class="app-name">Photoshop</div>
+                  <div class="app-level">Advanced</div>
+                </button>
+                <button type="button" class="software-app-tile" data-tool="Illustrator: Vector icons, crisp UI badges, and clean kinetic typography assets for reels & explainers.">
+                  <div class="app-glyph" style="background:#330000; color:#FF9A00; border:2px solid #FF9A00;">Ai</div>
+                  <div class="app-name">Illustrator</div>
+                  <div class="app-level">Design</div>
+                </button>
+                <button type="button" class="software-app-tile" data-tool="Blender 3D: 3D environments, dynamic camera sweeps, and depth integration for Kanao-style 3D anime edits.">
+                  <div class="app-glyph" style="background:#2B1606; color:#F5792A; border:2px solid #F5792A;">Bl</div>
+                  <div class="app-name">Blender 3D</div>
+                  <div class="app-level">3D & VFX</div>
+                </button>
+              </div>
+
+              <div class="sd-tool-readout" id="sdToolReadout">
+                <strong>After Effects:</strong> My primary engine for 3D camera projection, Twixtor velocity ramping, compositing, and manga VFX.
+              </div>
+            </div>
+
+            <!-- Lanyard ID -->
+            <div class="lanyard-badge-card">
+              <div class="lanyard-clip"></div>
+              <h4 class="lanyard-title">EDITORIAL PRINCIPLES</h4>
+              <div class="lanyard-skills-list">
+                <span class="lanyard-tag">Retention-First Pacing</span>
+                <span class="lanyard-tag">Sound-Visual Harmony</span>
+                <span class="lanyard-tag">Frame-Accurate Sync</span>
+                <span class="lanyard-tag">Fast Turnaround</span>
+              </div>
+            </div>
+
+            <!-- Standing Avatar Holding Editorial Poster -->
+            <div class="desk-poster-avatar reveal-on-scroll" id="deskAvatarBuddy" title="Click to swap attire!">
+              <img src="assets/images/avatars/uniform-1.png" alt="Standing Editor Avatar" class="desk-avatar-img" id="deskAvatarImg">
+              <div class="desk-held-poster">
+                <div class="tape-strip" style="left:50%; transform:translateX(-50%) rotate(-3deg);"></div>
+                <div class="poster-kicker">VERIFIED RECORD</div>
+                <div class="poster-big">100+ CLIENTS</div>
+                <div class="poster-sub">Level 2 Fiverr • Click me to swap fit!</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         04. INTERACTIVE PROJECT BUILDER & CONTACT
+         ========================================================= -->
+    <section class="ed-section ed-section-alt" id="contact">
+      <div class="container">
+
+        <div class="ed-heading-row">
+          <div>
+            <div class="ed-kicker">05 / BOOK A CUT</div>
+            <h2 class="ed-title">BUILD YOUR <span>PROJECT</span></h2>
+          </div>
+          <p class="ed-lead">Pick what you need below to auto-build your brief, then send it directly or order through Fiverr Level 2.</p>
+        </div>
+
+        <div class="contact-layout">
+          <!-- Left: Interactive Scope Builder & Direct Links -->
+          <div>
+            <div class="builder-box">
+              <div class="builder-step-label">1. Select Edit Style</div>
+              <div class="builder-chips-wrap" id="builderTypeChips">
+                <button type="button" class="builder-chip selected" data-type="Viral Reels / Shorts">Viral Reels / Shorts</button>
+                <button type="button" class="builder-chip" data-type="3D Anime / AMV">3D Anime / AMV</button>
+                <button type="button" class="builder-chip" data-type="Podcast + Micro-Clips">Podcast + Clips</button>
+                <button type="button" class="builder-chip" data-type="Gaming / GMV">Gaming / GMV</button>
+                <button type="button" class="builder-chip" data-type="Custom Sound Design">Sound Design</button>
+              </div>
+
+              <div class="builder-step-label">2. Toggle Add-Ons</div>
+              <div class="builder-chips-wrap" id="builderAddonChips">
+                <button type="button" class="builder-chip selected" data-addon="Custom SFX & Bass">Custom SFX</button>
+                <button type="button" class="builder-chip" data-addon="3D Camera Projection">3D Camera</button>
+                <button type="button" class="builder-chip selected" data-addon="Kinetic Captions">Kinetic Captions</button>
+                <button type="button" class="builder-chip" data-addon="24-48h Rush Delivery">24-48h Rush</button>
+              </div>
+
+              <div class="builder-summary-ticket" id="builderTicket">
+                <strong>BRIEF TICKET:</strong> Viral Reels / Shorts + Custom SFX & Bass + Kinetic Captions
+              </div>
+            </div>
+
+            <div class="socials-cards-grid">
+              <a href="https://www.fiverr.com/haiderdoesedits?public_mode=true" target="_blank" rel="noopener noreferrer" class="social-pill-card">
+                <div class="social-icon-box icon-fiverr"><span style="font-weight:900;">fi</span></div>
+                <div class="social-card-text">
+                  <h5>Fiverr Level 2</h5>
+                  <p>100+ Clients • 5.0 ★</p>
+                </div>
+              </a>
+
+              <a href="https://www.instagram.com/haiderdoesedits/?hl=en" target="_blank" rel="noopener noreferrer" class="social-pill-card">
+                <div class="social-icon-box icon-instagram">IG</div>
+                <div class="social-card-text">
+                  <h5>@haiderdoesedits</h5>
+                  <p>DMs Open</p>
+                </div>
+              </a>
+
+              <a href="https://www.youtube.com/@haiderdoesedits4257" target="_blank" rel="noopener noreferrer" class="social-pill-card">
+                <div class="social-icon-box icon-youtube">▶</div>
+                <div class="social-card-text">
+                  <h5>YouTube</h5>
+                  <p>@haiderdoesedits4257</p>
+                </div>
+              </a>
+
+              <a href="https://www.instagram.com/qasimasadsalam/?hl=en" target="_blank" rel="noopener noreferrer" class="social-pill-card">
+                <div class="social-icon-box" style="background:#5B51D8;">★</div>
+                <div class="social-card-text">
+                  <h5>@qasimasadsalam</h5>
+                  <p>200+ Reels Client</p>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: Direct Message Form + Inviting Avatar Wingman -->
+          <div class="contact-form-panel">
+            <div class="contact-avatar-wingman" id="contactAvatarBuddy" title="Click to start your brief!">
+              <img src="assets/images/avatars/jersey-2.png" alt="Reaching Hand Avatar" class="contact-wingman-img">
+              <div class="avatar-signboard" style="background:var(--red); color:#fff; border-color:#fff;">Drop footage links →</div>
+            </div>
+            <h3 style="font-family:var(--font-display); font-size:2rem; margin-bottom:4px;">DISPATCH BRIEF</h3>
+            <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:20px;">Send your footage links and vision directly.</p>
+
+            <form id="contactForm">
+              <div class="form-group">
+                <label class="form-label" for="contactName">Your Name / Channel</label>
+                <input type="text" id="contactName" class="form-input" placeholder="e.g. Alex / Creator Studio" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="contactService">Selected Style</label>
+                <input type="text" id="contactService" class="form-input" value="Viral Reels / Shorts" readonly>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="contactMessage">Footage Links & Notes</label>
+                <textarea id="contactMessage" class="form-textarea" placeholder="Share Google Drive / YouTube reference links, pacing style, and deadline..." required></textarea>
+              </div>
+              <button type="submit" class="btn-submit-form">
+                <span>Send Project Inquiry ↗</span>
+              </button>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div>
+        <div style="font-family:var(--font-display); font-size:1.5rem; letter-spacing:1px;">
+          HAIDER ABBAS // <span style="color:var(--red-bright);">haiderdoesedits</span>
+        </div>
+        <div class="footer-copy">© 2019–2026 Haider Abbas. Video Editor & Motion Artist.</div>
+      </div>
+      <ul class="footer-quick-links">
+        <li><a href="#hero">Top ↑</a></li>
+        <li><a href="#qasim-showcase">Qasim Reels</a></li>
+        <li><a href="#works">Edit Vault</a></li>
+        <li><a href="https://www.fiverr.com/haiderdoesedits?public_mode=true" target="_blank" rel="noopener noreferrer">Fiverr</a></li>
+        <li><a href="https://www.instagram.com/haiderdoesedits/?hl=en" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="https://www.youtube.com/@haiderdoesedits4257" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       VIDEO MODAL PLAYER
+       ========================================================= -->
+  <div class="video-modal-backdrop" id="videoModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalVideoTitle">
+    <div class="video-modal-container" id="videoModalContainer">
+      <div class="modal-header-bar">
+        <h4 class="modal-video-title" id="modalVideoTitle">Loading Video...</h4>
+        <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-iframe-wrapper">
+        <iframe id="modalVideoIframe" class="modal-iframe" src="" title="Video Player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      </div>
+      <div class="modal-details-bar">
+        <p class="modal-desc-text" id="modalVideoDesc"></p>
+        <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+          <button type="button" class="admin-btn" id="modalPrevBtn" title="Previous video (Left Arrow)">← Prev</button>
+          <button type="button" class="admin-btn" id="modalNextBtn" title="Next video (Right Arrow)">Next →</button>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="modal-direct-btn" id="modalDirectLink">Open Direct ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       VISUAL EDIT MODE TOOLBAR & MODALS (Ctrl + E)
+       ========================================================= -->
+  <aside class="visual-admin-bar" id="visualAdminBar" aria-label="Visual Studio Toolbar">
+    <button class="admin-btn admin-btn-toggle" id="toggleEditModeBtn" title="Shortcut: Ctrl + E">
+      <span>✏️ Edit Mode: <strong id="editModeStateText">OFF</strong></span>
+    </button>
+    <button class="admin-btn admin-btn-accent" id="adminAddVideoBtn" style="display:none;">+ Add Video</button>
+    <button class="admin-btn" id="adminSaveExportBtn" style="display:none;">💾 Save / Export</button>
+    <button class="admin-btn" id="adminResetBtn" style="display:none;">↺ Reset</button>
+  </aside>
+
+  <!-- Add Video Modal -->
+  <div class="admin-modal-backdrop" id="adminAddVideoModal" role="dialog" aria-modal="true">
+    <div class="admin-modal-box">
+      <div class="admin-modal-header">
+        <h3 class="admin-modal-title">ADD <span>NEW VIDEO</span></h3>
+        <button class="modal-close-btn" id="adminCloseAddModalBtn">✕</button>
+      </div>
+      <form id="adminAddVideoForm">
+        <div class="form-group">
+          <label class="form-label" for="newVideoUrl">Video Link (YouTube or Google Drive)</label>
+          <input type="url" id="newVideoUrl" class="form-input" placeholder="https://www.youtube.com/watch?v=... or https://drive.google.com/..." required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="newVideoTitle">Video Title</label>
+          <input type="text" id="newVideoTitle" class="form-input" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="newVideoSubtitle">Subtitle / Edit Style</label>
+          <input type="text" id="newVideoSubtitle" class="form-input">
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px;">
+          <div class="form-group">
+            <label class="form-label" for="newVideoCategory">Category</label>
+            <select id="newVideoCategory" class="form-input">
+              <option value="featured">★ Featured Edits</option>
+              <option value="anime">Anime & 3D Edits</option>
+              <option value="irl-podcast">IRL & Podcast Reels</option>
+              <option value="gmv">Gaming / GMV</option>
+              <option value="sound-design">Sound Design</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="newVideoFormat">Format</label>
+            <select id="newVideoFormat" class="form-input">
+              <option value="reel">📱 9:16 Vertical Reel</option>
+              <option value="widescreen">🎬 16:9 Widescreen</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="newVideoThumbnail">Custom Thumbnail (Optional)</label>
+          <div style="display:flex; gap:8px;">
+            <input type="text" id="newVideoThumbnail" class="form-input" placeholder="Image URL or browse PC...">
+            <button type="button" class="admin-btn" id="btnPickNewThumbFile">📁 Browse</button>
+          </div>
+          <input type="file" id="newThumbFileInput" accept="image/*" style="display:none;">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="newVideoDesc">Description</label>
+          <textarea id="newVideoDesc" class="form-textarea" style="min-height:70px;"></textarea>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="newVideoSoftware">Software (comma separated)</label>
+          <input type="text" id="newVideoSoftware" class="form-input" placeholder="After Effects, Premiere Pro">
+        </div>
+        <button type="submit" class="btn-submit-form" style="background:var(--studio-cyan); color:#000;">✓ Add Video</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Add Qasim Reel Modal -->
+  <div class="admin-modal-backdrop" id="addQasimModal" role="dialog" aria-modal="true">
+    <div class="admin-modal-box">
+      <div class="admin-modal-header">
+        <h3 class="admin-modal-title">ADD <span>QASIM REEL</span></h3>
+        <button class="modal-close-btn" id="closeAddQasimModalBtn">✕</button>
+      </div>
+      <form id="addQasimReelForm">
+        <div class="form-group">
+          <label class="form-label" for="qasimReelTitle">Reel Title</label>
+          <input type="text" id="qasimReelTitle" class="form-input" placeholder="e.g. How to Invest in 2026" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="qasimReelViews">Views Count</label>
+          <input type="text" id="qasimReelViews" class="form-input" placeholder="e.g. 1.8M Views" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="qasimReelUrl">Video Link (Google Drive or Instagram Reel URL)</label>
+          <input type="url" id="qasimReelUrl" class="form-input" placeholder="https://www.instagram.com/reel/... or Drive link" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="qasimReelThumbInput">Thumbnail Image (URL or Browse PC)</label>
+          <div style="display:flex; gap:8px;">
+            <input type="text" id="qasimReelThumbInput" class="form-input" placeholder="Paste URL or pick image...">
+            <button type="button" class="admin-btn" id="btnPickQasimThumb">📁 Browse</button>
+          </div>
+          <input type="file" id="qasimThumbFileHidden" accept="image/*" style="display:none;">
+        </div>
+        <button type="submit" class="btn-submit-form" style="background:var(--studio-cyan); color:#000;">✓ Add to Qasim Showcase</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Change Video Thumbnail Modal -->
+  <div class="admin-modal-backdrop" id="changeThumbnailModal" role="dialog" aria-modal="true">
+    <div class="admin-modal-box">
+      <div class="admin-modal-header">
+        <h3 class="admin-modal-title">CHANGE <span>THUMBNAIL</span></h3>
+        <button class="modal-close-btn" id="closeThumbModalBtn">✕</button>
+      </div>
+      <div style="background:#0E0F14; border:2px dashed rgba(34,211,238,0.4); border-radius:8px; padding:20px; text-align:center; margin-bottom:16px;">
+        <input type="file" id="modalThumbFileInput" accept="image/*" style="display:none;">
+        <button type="button" class="admin-btn admin-btn-accent" id="btnChoosePcImage">📁 Upload Image From PC</button>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="modalThumbUrlInput">Or Paste Image URL</label>
+        <input type="url" id="modalThumbUrlInput" class="form-input" placeholder="https://...">
+      </div>
+      <button type="button" class="btn-submit-form" id="btnApplyThumbUrl">Apply URL Thumbnail</button>
+    </div>
+  </div>
+
+  <!-- Change Site Image Modal -->
+  <div class="admin-modal-backdrop" id="siteImageModal" role="dialog" aria-modal="true">
+    <div class="admin-modal-box">
+      <div class="admin-modal-header">
+        <h3 class="admin-modal-title">CHANGE <span>IMAGE</span></h3>
+        <button class="modal-close-btn" id="closeSiteImageModalBtn">✕</button>
+      </div>
+      <div style="background:#0E0F14; border:2px dashed rgba(34,211,238,0.4); border-radius:8px; padding:20px; text-align:center; margin-bottom:16px;">
+        <input type="file" id="siteImageFileInput" accept="image/*" style="display:none;">
+        <button type="button" class="admin-btn admin-btn-accent" id="btnChooseSiteImageFromPc">📁 Upload Picture From PC</button>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="siteImageUrlInput">Or Paste Image URL</label>
+        <input type="url" id="siteImageUrlInput" class="form-input" placeholder="https://...">
+      </div>
+      <button type="button" class="btn-submit-form" id="btnApplySiteImageUrl">Apply Image URL</button>
+    </div>
+  </div>
+
+  <!-- Manage Video Sections Modal -->
+  <div class="admin-modal-backdrop" id="categoryManagerModal" role="dialog" aria-modal="true">
+    <div class="admin-modal-box">
+      <div class="admin-modal-header">
+        <h3 class="admin-modal-title">MANAGE <span>SECTIONS</span></h3>
+        <button class="modal-close-btn" id="closeCategoryModalBtn">✕</button>
+      </div>
+      <h4 id="catModalVideoTitle" style="color:#fff; margin-bottom:10px;"></h4>
+      <form id="categoryManagerForm">
+        <div style="display:flex; flex-direction:column; gap:10px; background:#0E0F14; padding:16px; border-radius:8px;">
+          <label><input type="checkbox" id="catCheckFeatured"> ★ Featured Edits</label>
+          <label><input type="checkbox" id="catCheckAnime"> Anime & 3D Edits</label>
+          <label><input type="checkbox" id="catCheckPodcast"> IRL & Podcast Reels</label>
+          <label><input type="checkbox" id="catCheckGmv"> Gaming / GMV</label>
+          <label><input type="checkbox" id="catCheckSound"> Sound Design</label>
+        </div>
+        <button type="submit" class="btn-submit-form" style="background:var(--studio-cyan); color:#000; margin-top:16px;">✓ Save Section Settings</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="notification-pill-toast" id="adminToast">Changes saved!</div>
+
+  <!-- Scroll-Triggered Corner Peeker Avatar -->
+  <div class="scroll-peeker-buddy" id="scrollPeekerBuddy">
+    <button type="button" class="peeker-close-btn" id="peekerCloseBtn" aria-label="Hide buddy">×</button>
+    <div class="peeker-bubble" id="peekerBubble">Still scrolling? Let's cut your next hit!</div>
+    <img src="assets/images/avatars/chibi-6.png" alt="Scroll Buddy Avatar" class="peeker-avatar-img">
+  </div>
+
+  <script src="assets/js/portfolio-data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
